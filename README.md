@@ -12,14 +12,15 @@ spec:
   domain: development
   project: eksempel
   serviceAccounts:
-  - externalAllowlist:
+  - name: sa1
+    externalAllowlist:
     - host: hest.no
     internalAllowlist:
     - host: a01dbfl039.adeo.no
-    name: sa1
-  - externalAllowlist:
+    
+  - name: sa2
+    externalAllowlist:
     - host: example.com
-    name: sa2
 ```
 
 >Prosjekt over er `Union prosjekt` og domene er `development, staging eller production`
