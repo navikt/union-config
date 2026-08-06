@@ -17,7 +17,9 @@ spec:
     - host: hest.no
     internalAllowlist:
     - host: a01dbfl039.adeo.no
-    
+    cloudSQL:
+    - ip: 34.33.34.33
+
   - name: sa2
     externalAllowlist:
     - host: example.com
